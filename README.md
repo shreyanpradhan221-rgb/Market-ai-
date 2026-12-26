@@ -80,13 +80,11 @@ The intended data flow is:
 AI interpretation is a separate explanatory layer and may or may not be treated as proof that a market prediction is correct. 
 ## MarketLab Dashboard
 
-The current development dashboard brings together candlestick
-visualization, technical indicators, drawing tools, and an
-AI-assisted market analysis interface.
+The current development dashboard brings together candlestick chart visualization, technical indicators, drawing tools, and an AI-assisted market analysis interface.
 
-![MarketLab Dashboard](IMAGE_URL)
+![MarketLab Dashboard](https://github.com/shreyanpradhan221-rgb/Market-ai-/blob/main/Screenshot%202026-12-26%20151046.png)
 
-*Development preview. Market values shown may be placeholder data.*
+*Development preview. Market values shown may be placeholders and should not be interpreted as live market data.*
 
 ## Setup
 

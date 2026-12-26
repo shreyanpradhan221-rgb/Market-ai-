@@ -77,7 +77,17 @@ The intended data flow is:
 
 `Frontend → FastAPI API → Data & Analysis Services → Results → Frontend`
 
-AI interpretation is a separate explanatory layer and should not be treated as proof that a market prediction is correct.
+AI interpretation is a separate explanatory layer and may or may not be treated as proof that a market prediction is correct. 
+## MarketLab Dashboard
+
+The current development dashboard brings together candlestick
+visualization, technical indicators, drawing tools, and an
+AI-assisted market analysis interface.
+
+![MarketLab Dashboard](IMAGE_URL)
+
+*Development preview. Market values shown may be placeholder data.*
+
 ## Setup
 
 ```bash

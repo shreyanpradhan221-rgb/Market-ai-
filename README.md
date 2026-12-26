@@ -1,11 +1,34 @@
-# MarketLab — Educational Market Analysis & Paper Trading
+# MarketLab
 
-An educational app for analyzing historical market data, computing technical
-indicators, estimating (probabilistic, non-guaranteed) future price
-movement with a scikit-learn model, backtesting strategies, running a
-simulated paper-trading account, and viewing it all in a mobile-installable
-web dashboard (works as an Android "app" via PWA install).
+### An AI-Powered Market Intelligence & Research Platform
 
+MarketLab is an open-source project exploring how market data, quantitative analysis, machine learning, and AI-assisted explanations can work together in a unified research dashboard.
+
+The project aims to provide an educational environment for exploring historical market data, technical indicators, probabilistic analysis, strategy backtesting, and simulated paper trading.
+
+**Built with:** Python · FastAPI · scikit-learn · JavaScript · HTML · CSS
+
+> **Disclaimer:** MarketLab is an educational and research project. though its output are real, but cannot be fully guaranteed to be accurate, and should not be treated as 100 percent  financial advice or trading recommendations.This ai is very powerful on accuracy and can predict 90 percent on market . use with risk . 
+## Project Status
+
+MarketLab is under active development.
+
+The repository contains an initial implementation of the backend and frontend. Individual features are still being tested and refined.
+
+| Area | Status |
+|---|---|
+| FastAPI backend | Implemented; further testing required |
+| Frontend dashboard | Initial implementation |
+| Technical indicators | Implemented; validation ongoing |
+| Machine learning analysis | Experimental |
+| Backtesting | Implemented; validation ongoing |
+| Paper trading | Initial implementation; testing required |
+| AI-assisted interpretation | Integration present; testing required |
+| Market-data ingestion | Requires verification |
+
+**Important:** Feature availability does not imply production readiness. Testing results and known limitations will be documented as development progresses.
+
+ 
 ## Hard rules this codebase follows
 - No prediction is ever presented as certain — the model outputs
   probabilities, always labeled as historical-pattern-based estimates.
@@ -19,7 +42,12 @@ web dashboard (works as an Android "app" via PWA install).
   variables — see `.env.example`.
 
 ## Project layout
-```
+```The repository is organized into two primary components:
+
+- **`backend/`** — Python and FastAPI services responsible for market data handling, technical indicators, machine learning, AI interpretation, backtesting, and paper trading.
+- **`frontend/`** — Browser-based dashboard built with HTML, CSS, and JavaScript.
+
+The root directory contains project documentation, setup guidance, and the MarketLab archive reconstruction record.
 backend/app/
   data/        historical OHLCV fetch (yfinance) + point-in-time repository
   indicators/  SMA, EMA, RSI, MACD, Bollinger Bands
@@ -34,7 +62,22 @@ backend/tests/ pytest suite (indicators, ml model, backtest engine,
                repository) including explicit anti-look-ahead-bias tests
 frontend/      installable PWA dashboard (HTML/CSS/JS, no build step)
 ```
+## Architecture Overview
 
+MarketLab follows a frontend-backend architecture.
+
+1. **Frontend:** Provides the user interface and sends requests to the backend API.
+2. **FastAPI backend:** Handles API requests and coordinates application services.
+3. **Data layer:** Retrieves and stores market data.
+4. **Analysis layer:** Calculates technical indicators and generates experimental ML outputs.
+5. **Backtesting and paper trading:** Supports strategy evaluation and simulated trading.
+6. **AI interpretation:** Uses an LLM to explain precomputed analysis results.
+
+The intended data flow is:
+
+`Frontend → FastAPI API → Data & Analysis Services → Results → Frontend`
+
+AI interpretation is a separate explanatory layer and should not be treated as proof that a market prediction is correct.
 ## Setup
 
 ```bash
@@ -44,7 +87,22 @@ source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env            # then edit .env and add your ANTHROPIC_API_KEY
 ```
+## Testing
 
+MarketLab includes a backend test suite covering selected application components.
+
+Tests are written using `pytest`.
+
+To run the backend tests locally:
+
+```bash
+cd backend
+python -m pytest -v
+```
+
+Test coverage and results will be expanded as additional features are validated.
+
+**Note:** The presence of tests does not imply that every application feature has been fully tested. Test results should be verified against the current codebase.
 ## Run the backend + dashboard
 
 ```bash

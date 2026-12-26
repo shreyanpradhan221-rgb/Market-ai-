@@ -78,11 +78,22 @@ The intended data flow is:
 `Frontend → FastAPI API → Data & Analysis Services → Results → Frontend`
 
 AI interpretation is a separate explanatory layer and may or may not be treated as proof that a market prediction is correct. 
-## MarketLab Dashboard
 
-The current development dashboard brings together candlestick chart visualization, technical indicators, drawing tools, and an AI-assisted market analysis interface.
+## 📸 Application Screenshots
 
-![MarketLab Dashboard](https://github.com/shreyanpradhan221-rgb/Market-ai-/blob/main/Screenshot%202026-12-26%20151046.png)
+The following screenshots show the current MarketLab development preview, including its dashboard, analysis and backtesting interface, paper trading interface, and AI Analyzer. Some displayed market values are placeholders, and certain features are still under development, testing, or validation.
+
+### 1. Dashboard Overview
+![Dashboard](https://github.com/shreyanpradhan221-rgb/Market-ai-/blob/main/Screenshot%202026-12-26%20151046.png)
+
+### 2. Analysis and Backtesting
+![Analysis and Backtesting](https://github.com/shreyanpradhan221-rgb/Market-ai-/blob/main/Screenshot%202026-12-26%20173509.png)
+
+### 3. Paper Trading
+![Paper Trading](https://github.com/shreyanpradhan221-rgb/Market-ai-/blob/main/Screenshot%202026-12-26%20174016.png)
+
+### 4. AI Analyzer
+![AI Analyzer](https://github.com/shreyanpradhan221-rgb/Market-ai-/blob/main/Screenshot%202026-12-26%20180207.png)
 
 *Development preview. Market values shown may be placeholders and should not be interpreted as live market data.*
 
